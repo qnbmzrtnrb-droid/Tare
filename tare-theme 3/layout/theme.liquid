@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="{{ request.locale.iso_code }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page_title }} — Taré</title>
+  <meta name="description" content="{{ page_description | escape }}">
+
+  {{ content_for_header }}
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Bebas+Neue&family=Montserrat:wght@200;300;400&display=swap" rel="stylesheet">
+  {{ 'tare-base.css' | asset_url | stylesheet_tag }}
+</head>
+<body>
+
+  {%- render 'cursor' -%}
+
+  <header class="site-nav" id="siteNav">
+    <a href="{{ routes.root_url }}" class="nav-logo">Taré</a>
+    <nav class="nav-links">
+      <a href="#coleccion">Colección</a>
+      <a href="#bundle">Bundle</a>
+      <button class="cart-btn" id="cartBtn">
+        Carrito
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </nav>
+  </header>
+
+  {%- render 'cart-drawer' -%}
+  <div class="toast" id="toast"></div>
+
+  <main>
+    {{ content_for_layout }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-logo">Taré</div>
+    <div class="footer-note">
+      Plata .925 · Baño Oro 14K<br>
+      Envíos a todo México y España
+    </div>
+    <div class="footer-social">
+      <a href="#">Instagram</a>
+      <a href="#">TikTok</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+
+  {{ 'tare-main.js' | asset_url | script_tag }}
+</body>
+</html>

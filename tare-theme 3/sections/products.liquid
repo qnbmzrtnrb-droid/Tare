@@ -1,0 +1,85 @@
+<section class="products" id="coleccion">
+  <div class="section-header">
+    <h2 class="section-title">La<br><em>Colección</em></h2>
+    <p class="section-note">100 piezas por modelo.<br>Cuando se acaban, se acaban.</p>
+  </div>
+  <div class="products-grid">
+
+    <!-- EL PADEL -->
+    <div class="product-card">
+      <div class="product-visual">
+        <div class="product-glow"></div>
+        <div class="limited-tag"><div class="limited-dot"></div><span class="limited-text">Limitado · 100 piezas</span></div>
+        <div class="photo-gallery" id="padel-gallery"
+          data-imgs="{{ 'padel-render.png' | asset_url }},{{ 'padel-hand.png' | asset_url }},{{ 'padel-lifestyle.png' | asset_url }}">
+          <div class="gallery-arrow-btn prev" onclick="prevPhoto('padel')">&#8249;</div>
+          <img class="gallery-main" id="prod-img-padel" src="{{ 'padel-render.png' | asset_url }}" alt="Dije El Padel"/>
+          <div class="gallery-arrow-btn next" onclick="nextPhoto('padel')">&#8250;</div>
+          <div class="gallery-dots">
+            <div class="gallery-dot active" onclick="switchPhoto('padel',0)"></div>
+            <div class="gallery-dot" onclick="switchPhoto('padel',1)"></div>
+            <div class="gallery-dot" onclick="switchPhoto('padel',2)"></div>
+          </div>
+        </div>
+      </div>
+      <div class="product-info">
+        <p class="product-material">Plata .925 · Baño Oro 14K · Zirconia Pavé</p>
+        <h3 class="product-name">El Padel</h3>
+        <p class="product-desc">Para los que entienden sin que les expliquen.<br>Cancha, sol, y cadena al cuello.</p>
+        <div class="product-footer">
+          <div class="product-price"><span>MXN</span>2,890</div>
+          <button class="btn-add" onclick="addToCart('El Padel','Plata .925 · Baño Oro 14K · Zirconia Pavé','MXN 2,890',2890,'padel',this)">Agregar</button>
+        </div>
+      </div>
+      <div class="inventory-bar-wrap">
+        <div class="inventory-bar-header">
+          <span class="inventory-label">Disponibilidad</span>
+          <span class="inventory-count" id="padel-sold-num">0 vendidos</span>
+        </div>
+        <div class="inventory-track"><div class="inventory-fill" id="padel-bar"></div></div>
+        <div class="inventory-remaining">Quedan <span id="padel-remaining">100</span> de 100 piezas</div>
+      </div>
+    </div>
+
+    <!-- HECHO EN MÉXICO -->
+    <div class="product-card">
+      <div class="product-visual">
+        <div class="product-glow"></div>
+        <div class="limited-tag"><div class="limited-dot"></div><span class="limited-text">Limitado · 100 piezas</span></div>
+        <div class="photo-gallery" id="mexico-gallery"
+          data-imgs="{{ 'mexico-render.png' | asset_url }},{{ 'mexico-hand.png' | asset_url }},{{ 'mexico-lifestyle.png' | asset_url }}">
+          <div class="gallery-arrow-btn prev" onclick="prevPhoto('mexico')">&#8249;</div>
+          <img class="gallery-main" id="prod-img-mexico" src="{{ 'mexico-render.png' | asset_url }}" alt="Dije Hecho en México"/>
+          <div class="gallery-arrow-btn next" onclick="nextPhoto('mexico')">&#8250;</div>
+          <div class="gallery-dots">
+            <div class="gallery-dot active" onclick="switchPhoto('mexico',0)"></div>
+            <div class="gallery-dot" onclick="switchPhoto('mexico',1)"></div>
+            <div class="gallery-dot" onclick="switchPhoto('mexico',2)"></div>
+          </div>
+        </div>
+      </div>
+      <div class="product-info">
+        <p class="product-material">Plata .925 · Baño Oro 14K · Onix Negro · Zirconia</p>
+        <h3 class="product-name">Hecho en México</h3>
+        <p class="product-desc">El Acapulco que ya no existe.<br>La vibra que nunca se va.</p>
+        <div class="product-footer">
+          <div class="product-price"><span>MXN</span>3,290</div>
+          <button class="btn-add" onclick="addToCart('Hecho en México','Plata .925 · Baño Oro 14K · Onix Negro','MXN 3,290',3290,'mexico',this)">Agregar</button>
+        </div>
+      </div>
+      <div class="inventory-bar-wrap">
+        <div class="inventory-bar-header">
+          <span class="inventory-label">Disponibilidad</span>
+          <span class="inventory-count" id="mexico-sold-num">0 vendidos</span>
+        </div>
+        <div class="inventory-track"><div class="inventory-fill" id="mexico-bar"></div></div>
+        <div class="inventory-remaining">Quedan <span id="mexico-remaining">100</span> de 100 piezas</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% schema %}
+{ "name": "Productos", "settings": [] }
+{% endschema %}
